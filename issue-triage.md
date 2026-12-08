@@ -58,3 +58,11 @@ Same protocol, applied to german-BioImaging/ome-zarr-ideas (143 issues) and save
 - Verdicts in `zulip-triage.tsv` (topic, messages, verdict, reason, url), same scheme as the forum.
 - Short and mid-length topics read in full (messages truncated); long threads (RFC-5, RFC-3, RFC-9, "MUST match", Fiji, Java S3) phrase-searched only.
 - Notes in `user-stories.tsv` are paraphrased and prefixed `Zulip (<topic>):`; no chat text is committed. `requested_by` uses Zulip display names.
+
+## ngff-rfc8-revisions issues, 2026-11-24
+
+Read the 19 issues with user-facing needs (of 50); the rest are spec mechanics (path syntax, traits, terminology). 1 new story (STORY-142, plate overview image, #33), 13 notes prefixed `rfc8-revisions#<n>:` on existing stories.
+
+## Optical pooled screening, 2026-12-08
+
+Sources: czbiohub-sf/cyclops-process (READMEs, convert/v3_metadata.py, pyramids/clims.py, auto_register), OPS Explorer, Liu et al. 2026 preprint, forum 119329 / ngff#441 (brieflow). Umbrella STORY-145 plus STORY-146–149; notes prefixed `Biohub OPS (cyclops-process):` on 006, 019, 026, 088, 092, 121, 126, 128, 135, and `Forum (119329):` on 092, 099.
